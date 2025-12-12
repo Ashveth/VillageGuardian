@@ -1,0 +1,8 @@
+{
+  "name": "CityGuardian-Lite",
+  "description": "Real-time urban risk prediction assistant using Gemini 2.5 Flash for rapid analysis of safety, crime, and environmental hazards.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
